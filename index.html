@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Víctor & Baleriana - Bodas de Plata 25 Años</title>
+<style>
+*{box-sizing:border-box;font-family:Georgia,serif}
+body{margin:0;background:#0a0a0a;color:#fff;text-align:center}
+.sobre{position:fixed;inset:0;background:linear-gradient(135deg,#c0c0c0,#f5f5f5,#a8a8a8);z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px;color:#111}
+.sobre h1{font-size:42px;margin:10px 0 0}
+.sobre p{font-size:18px}
+.btn-abrir{background:#111;color:#e8e8e8;border:0;padding:16px 30px;border-radius:999px;font-size:18px;font-weight:900;cursor:pointer;margin-top:16px}
+.hero{padding:20px 14px 10px;background:linear-gradient(180deg,#1a1a1a,#000)}
+.hero img{width:100%;max-width:520px;border-radius:20px;border:4px solid #c0c0c0;box-shadow:0 10px 30px rgba(255,255,255,.2)}
+.nombres{font-size:38px;margin:14px 0 4px;color:#e8e8e8}
+.plata{font-size:20px;letter-spacing:4px;color:#c0c0c0;font-weight:900}
+.fecha{font-size:22px;font-weight:900;margin:12px 0}
+.count{display:flex;gap:8px;justify-content:center;margin:16px 0}
+.count div{background:#fff;color:#111;border-radius:14px;padding:10px 6px;min-width:70px}
+.count b{font-size:26px;display:block}
+.count span{font-size:11px;font-weight:900}
+.card{background:#fff;color:#111;border-radius:20px;padding:18px;margin:14px;max-width:640px;margin-left:auto;margin-right:auto;text-align:left}
+.card h2{color:#555;text-align:center;margin:0 0 10px}
+.card img{width:100%;border-radius:14px;margin-top:10px}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.galeria img{width:100%;height:170px;object-fit:cover;border-radius:14px}
+.btn{display:block;background:#111;color:#fff;text-decoration:none;padding:15px;border-radius:999px;font-weight:900;margin:10px 0;text-align:center}
+.btn.verde{background:#25D366}
+.btn.plata{background:#c0c0c0;color:#111}
+video{width:100%;border-radius:14px;margin-top:10px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin-top:8px;font-size:15px}
+.footer{padding:20px;font-size:13px;color:#aaa}
+</style>
+</head>
+<body>
+
+<div class="sobre" id="sobre">
+<div style="font-size:60px">✉️</div>
+<p>BODAS DE PLATA - 25 AÑOS</p>
+<h1>Víctor & Baleriana</h1>
+<p>Tenemos algo que contarte...</p>
+<button class="btn-abrir" onclick="abrirInv()">ABRIR INVITACIÓN 💌</button>
+</div>
+
+<div class="hero">
+<p class="plata">✨ BODAS DE PLATA ✨</p>
+<img src="foto-portada.jpg" alt="Víctor y Baleriana">
+<div class="nombres">Víctor Regalado Herrera<br>&<br>Baleriana Pacheco Vázquez</div>
+<p>25 años de amor, de familia, de historias<br>Y queremos celebrarlo contigo</p>
+<div class="fecha">SÁBADO 24 DE ABRIL DEL 2027<br>8:00 P.M.<br>SALÓN CASIO BELLAVISTA - LA PAZ, BCS</div>
+<div class="count">
+<div><b id="d">--</b><span>DÍAS</span></div>
+<div><b id="h">--</b><span>HORAS</span></div>
+<div><b id="m">--</b><span>MINUTOS</span></div>
+<div><b id="s">--</b><span>SEGUNDOS</span></div>
+</div>
+<p id="falta" style="color:#c0c0c0;font-weight:900"></p>
+<button onclick="document.getElementById('musica').play()" style="background:#c0c0c0;border:0;padding:12px 20px;border-radius:999px;font-weight:900;cursor:pointer">🎵 PONER MÚSICA</button>
+<audio id="musica" loop><source src="musica.mp3" type="audio/mpeg"></audio>
+</div>
+
+<div class="card">
+<h2>📖 NUESTRA HISTORIA - EN ORDEN</h2>
+<p><b>Así empezamos...</b> Jovencitos, sin saber que venían 25 años de aventuras.</p>
+<img src="foto-2002.jpg">
+<p><b>Luego llegó la boda, los hijos, la casa, los viajes...</b> Y aquí seguimos, juntos.</p>
+<img src="foto-familia.jpg">
+<p><b>Y hoy, 25 años después, seguimos eligiendo el uno al otro.</b></p>
+<img src="foto-ahora.jpg">
+</div>
+
+<div class="card">
+<h2>🎥 ASÍ SE PONE CON NOSOTROS</h2>
+<p>Si así nos ponemos en una fiesta normal, imagínate en las Bodas de Plata...</p>
+<video controls src="video-fiesta.mp4"></video>
+</div>
+
+<div class="card">
+<h2>📸 25 AÑOS EN FOTOS</h2>
+<div class="galeria">
+<img src="foto-1.jpg"><img src="foto-2.jpg">
+<img src="foto-3.jpg"><img src="foto-4.jpg">
+<img src="foto-5.jpg"><img src="foto-6.jpg">
+<img src="foto-7.jpg"><img src="foto-8.jpg">
+</div>
+<p style="text-align:center;font-size:13px;color:#777">De jovencitos a 25 años después... y lo que falta.</p>
+</div>
+
+<div class="card">
+<h2>🎉 DETALLES DE LA FIESTA</h2>
+<p><b>📅 Fecha:</b> Sábado 24 de Abril del 2027<br>
+<b>🕗 Hora:</b> 8:00 p.m.<br>
+<b>📍 Lugar:</b> Salón Casio Bellavista, La Paz, BCS<br>
+<b>👔 Código:</b> Elegante - Toque plateado<br>
+<b>💃 Habrá:</b> Cena, música, baile y mucha historia que contar</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Salon+Casio+Bellavista+La+Paz+BCS" target="_blank">📍 CÓMO LLEGAR</a>
+</div>
+
+<div class="card">
+<h2>✅ CONFIRMA TU ASISTENCIA</h2>
+<p>Escribe tu nombre y cuántos van, y se manda directo a nuestro WhatsApp.</p>
+<input type="text" id="nombreInv" placeholder="Tu nombre">
+<select id="cuantos"><option value="1 persona">Voy yo solo - 1 persona</option><option value="2 personas">Vamos 2 personas</option><option value="3 personas">Vamos 3 personas</option><option value="4 personas">Vamos 4 personas</option><option value="No puedo ir">No puedo ir, pero les mando abrazo</option></select>
+<a class="btn verde" href="#" onclick="confirmar();return false;">📲 CONFIRMAR POR WHATSAPP</a>
+</div>
+
+<div class="footer">
+<b>VÍCTOR & BALERIANA - BODAS DE PLATA</b><br>
+25 años - 24 de Abril del 2027 - La Paz, BCS<br>
+Te esperamos con todo el corazón ❤️
+</div>
+
+<script>
+function abrirInv(){document.getElementById('sobre').style.display='none';}
+let meta=new Date('2027-04-24T20:00:00').getTime();
+function tick(){
+let ahora=new Date().getTime();
+let dif=meta-ahora;
+if(dif<0){document.getElementById('falta').textContent='¡HOY ES EL DÍA!';return;}
+let d=Math.floor(dif/86400000);let h=Math.floor((dif%86400000)/3600000);let m=Math.floor((dif%3600000)/60000);let s=Math.floor((dif%60000)/1000);
+document.getElementById('d').textContent=d;document.getElementById('h').textContent=h;document.getElementById('m').textContent=m;document.getElementById('s').textContent=s;
+document.getElementById('falta').textContent='Faltan '+d+' días para celebrar juntos';
+}
+setInterval(tick,1000);tick();
+function confirmar(){
+let n=document.getElementById('nombreInv').value.trim();
+let c=document.getElementById('cuantos').value;
+if(!n){alert('Escribe tu nombre para confirmar');return;}
+let msg='Hola Víctor y Baleriana! Soy '+encodeURIComponent(n)+' - Confirmo: '+encodeURIComponent(c)+' - Bodas de Plata 24 Abril 2027';
+window.open('https://wa.me/5216122009114?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
