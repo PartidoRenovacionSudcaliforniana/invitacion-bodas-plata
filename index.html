@@ -3,14 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>25 Años - Bodas de Plata - Vic & Gina</title>
+<title>25 Años - Bodas de Plata - Victor & Baleriana</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:Georgia,serif;background:#fff8f0;color:#3a2a2a;text-align:center}
   .portada{height:100vh;background:url('foto-portada.jpg') center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:60px;color:white;text-shadow:2px 2px 8px #000}
   .portada h1{font-size:52px}
   .portada p{font-size:22px;margin-top:10px}
-  .btn{background:#c9a24b;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:20px}
+  .btn{background:#c9a24b;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:20px;border:none;cursor:pointer;font-size:16px}
+  .btn2{background:#3a2a2a;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:20px;border:none;cursor:pointer;font-size:16px}
   .seccion{padding:50px 20px;max-width:900px;margin:auto}
   .seccion h2{font-size:32px;color:#8a6a1f;margin-bottom:15px}
   .seccion p{font-size:18px;line-height:1.7}
@@ -19,6 +20,10 @@
   .galeria img{width:100%;height:220px;object-fit:cover;border-radius:12px}
   @media(min-width:700px){.galeria{grid-template-columns:repeat(3,1fr)}.galeria img{height:260px}}
   .footer{background:#3a2a2a;color:white;padding:40px 20px}
+  #galeria-completa{display:none}
+  #letra{font-size:20px;font-style:italic;min-height:60px;margin-top:20px;color:#8a6a1f;line-height:1.6}
+  .tarjeta{background:white;padding:25px;border-radius:20px;margin:15px 0;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+  .aviso{font-size:14px;color:#888;margin-top:10px}
 </style>
 </head>
 <body>
@@ -26,12 +31,23 @@
 <!-- PORTADA -->
 <div class="portada">
   <p>25 AÑOS JUNTOS</p>
-  <h1>Vic & Gina</h1>
+  <h1>Victor & Baleriana</h1>
   <p>Bodas de Plata • 2001 - 2026</p>
   <a class="btn" href="#historia">Ver Nuestra Historia ↓</a>
 </div>
 
-<!-- HISTORIA -->
+<!-- MUSICA - 1 MINUTO 30 SEGUNDOS - ARCHIVO cancion1.mp3 -->
+<div class="seccion" id="musica">
+  <h2>🎵 Nuestra Canción</h2>
+  <p><b>Shania Twain - You're Still the One</b></p>
+  <p>Éramos jóvenes... nadie pensaba que lo lograríamos. Y aquí seguimos, 25 años después.</p>
+  <button class="btn" onclick="reproducir()">▶️ Reproducir Nuestra Canción (1:30)</button>
+  <div id="letra">Presiona play y deja que la letra te cuente nuestra historia...</div>
+  <p class="aviso">Fragmento de 1 minuto 30 segundos para nuestra invitación familiar.</p>
+  <audio id="cancion" src="cancion1.mp3"></audio>
+</div>
+
+<!-- HISTORIA - SOLO 3 FOTOS -->
 <div class="seccion" id="historia">
   <h2>Nuestra Historia</h2>
   <p>Todo empezó en el 2001. Y 25 años después, aquí seguimos. Con más amor, con familia, con historias que no caben en una sola foto.</p>
@@ -39,47 +55,118 @@
   <p><b>2002</b> - Así empezaba todo. Jóvenes, con sueños, sin saber que venía lo mejor.</p>
   <img class="foto-grande" src="foto-familia.jpg" alt="Nuestros tesoros">
   <p><b>Nuestros Tesoros</b> - Lo más valioso que nos dio la vida. Nuestra familia.</p>
-  <a class="btn" href="#galeria">Ver Galería de Fotos</a>
+  <button class="btn2" onclick="mostrarGaleria()">📸 Fotos del Recuerdo - Ver Todas</button>
 </div>
 
-<!-- GALERIA EN ORDEN POR FECHA DE DESCARGA -->
-<div class="seccion" id="galeria">
-  <h2>Galería - 25 Años de Recuerdos</h2>
-  <p>Del 11:21 AM al 12:06 PM - En orden como las guardaste.</p>
+<!-- DETALLES -->
+<div class="seccion">
+  <h2>Detalles de la Celebración</h2>
+  <div class="tarjeta">
+    <h3>📅 Fecha y Lugar</h3>
+    <p><b>PENDIENTE - Dime fecha y lugar y lo pongo aquí</b></p>
+  </div>
+  <div class="tarjeta">
+    <h3>👨‍👩‍👧 Padrinos</h3>
+    <p><b>PENDIENTE - Pásame nombres de padrinos</b></p>
+  </div>
+  <div class="tarjeta">
+    <h3>❤️ Nuestros Hijos</h3>
+    <p><b>PENDIENTE - Pásame nombres de tus hijos</b></p>
+  </div>
+  <div class="tarjeta">
+    <h3>✨ Temática</h3>
+    <p>Bodas de Plata - 25 Años. Colores: Plata, dorado y blanco.</p>
+  </div>
+  <div class="tarjeta">
+    <h3>👔 Código de Vestimenta</h3>
+    <p><b>PENDIENTE - ¿Formal? ¿Plata? Dime y lo pongo</b><br>Evitar blanco y plata, esos colores son solo para Victor y Baleriana.</p>
+  </div>
 </div>
 
-<div class="galeria">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.21.51%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.02%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.06%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.10%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.15%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.23.10%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.24.10%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.24.11%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.25.06%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.26.51%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.05%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.23%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.41%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.50%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.28.44%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.29.29%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.29.53%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.30.21%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.30.57%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.31.16%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.31.55%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.32.16%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.32.58%20AM.jpeg">
-  <img src="WhatsApp%20Image%202026-12-09%20at%2011.33.15%20AM.jpeg">
+<!-- GALERIA OCULTA - SOLO SI LE PICAN -->
+<div id="galeria-completa">
+  <div class="seccion">
+    <h2>Galería - 25 Años de Recuerdos</h2>
+    <p>Del 11:21 AM al 12:06 PM - En orden como las guardaste.</p>
+  </div>
+  <div class="galeria">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.21.51%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.02%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.06%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.10%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.22.15%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.23.10%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.24.10%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.24.11%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.25.06%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.26.51%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.05%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.23%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.41%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.27.50%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.28.44%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.29.29%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.29.53%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.30.21%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.30.57%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.31.16%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.31.55%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.32.16%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.32.58%20AM.jpeg">
+    <img src="WhatsApp%20Image%202026-12-09%20at%2011.33.15%20AM.jpeg">
+  </div>
 </div>
 
 <div class="footer">
   <h2>Gracias por ser parte de nuestra historia</h2>
-  <p>Vic & Gina • Bodas de Plata • 25 Años</p>
+  <p>Victor & Baleriana • Bodas de Plata • 25 Años</p>
   <p style="margin-top:15px">Con todo nuestro amor, para toda la familia.</p>
 </div>
+
+<script>
+function mostrarGaleria(){
+  var g = document.getElementById('galeria-completa');
+  if(g.style.display === 'block'){ g.style.display='none'; } else { g.style.display='block'; g.scrollIntoView({behavior:'smooth'}); }
+}
+let letras = [
+  "Parece que lo logramos...",
+  "Mira hasta dónde hemos llegado, cariño mío",
+  "Puede que hayamos tomado el camino largo",
+  "Pero sabíamos que algún día llegaríamos",
+  "Ellos decían: 'Apuesto a que nunca lo lograrán'",
+  "Pero solo míranos, seguimos firmes",
+  "Seguimos juntos, seguimos fuertes",
+  "Sigues siendo el único...",
+  "Sigues siendo a quien corro, a quien pertenezco",
+  "Sigues siendo a quien quiero para toda la vida",
+  "Sigues siendo a quien amo",
+  "El único con quien sueño",
+  "Sigues siendo a quien le doy mi beso de buenas noches",
+  "Gracias por amarme...",
+  "Por quedarte a mi lado...",
+  "25 años después...",
+  "Y seguimos siendo el uno del otro",
+  "Victor & Baleriana - Para siempre"
+];
+let i = 0;
+let intervalo = null;
+function reproducir(){
+  var audio = document.getElementById('cancion');
+  audio.currentTime = 0;
+  audio.play();
+  if(intervalo) clearInterval(intervalo);
+  i = 0;
+  intervalo = setInterval(function(){
+    document.getElementById('letra').innerText = letras[i % letras.length];
+    i++;
+    if(audio.currentTime >= 90){
+      audio.pause();
+      clearInterval(intervalo);
+      document.getElementById('letra').innerText = "Victor & Baleriana - 25 años - Y seguimos siendo el uno del otro ❤️";
+    }
+  }, 5000);
+}
+</script>
 
 </body>
 </html>
