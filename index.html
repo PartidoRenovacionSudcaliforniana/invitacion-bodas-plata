@@ -24,6 +24,10 @@
   #letra{font-size:20px;font-style:italic;min-height:60px;margin-top:20px;color:#8a6a1f;line-height:1.6}
   .tarjeta{background:white;padding:25px;border-radius:20px;margin:15px 0;box-shadow:0 5px 15px rgba(0,0,0,.1)}
   .aviso{font-size:14px;color:#888;margin-top:10px}
+  .fotos-crecieron{display:grid;grid-template-columns:1fr;gap:20px;margin-top:20px}
+  @media(min-width:700px){.fotos-crecieron{grid-template-columns:repeat(3,1fr)}}
+  .fotos-crecieron img{width:100%;height:280px;object-fit:cover;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+  .fotos-crecieron p{font-size:16px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -32,7 +36,7 @@
 <div class="portada">
   <p>25 AÑOS JUNTOS</p>
   <h1>Victor & Baleriana</h1>
-  <p>Bodas de Plata • 2001 - 2026</p>
+  <p>Bodas de Plata • 2002 - 2027</p>
   <a class="btn" href="#historia">Ver Nuestra Historia ↓</a>
 </div>
 
@@ -47,14 +51,34 @@
   <audio id="cancion" src="cancion1.mp3"></audio>
 </div>
 
-<!-- HISTORIA - SOLO 3 FOTOS -->
+<!-- HISTORIA -->
 <div class="seccion" id="historia">
   <h2>Nuestra Historia</h2>
-  <p>Todo empezó en el 2001. Y 25 años después, aquí seguimos. Con más amor, con familia, con historias que no caben en una sola foto.</p>
+  <p>Todo empezó en abril del 2000, con una mirada, risas y un beso que sellaron el inicio de lo que se volvió destino.<br><br>
+  En abril del 2002 nos dijimos sí para siempre.<br><br>
+  Hoy cumplimos 25 años de caminar juntos, y seguimos con el mismo amor del primer día.</p>
   <img class="foto-grande" src="foto-2002.jpg" alt="2002 - Camisa azul">
   <p><b>2002</b> - Así empezaba todo. Jóvenes, con sueños, sin saber que venía lo mejor.</p>
-  <img class="foto-grande" src="foto-familia.jpg" alt="Nuestros tesoros">
-  <p><b>Nuestros Tesoros</b> - Lo más valioso que nos dio la vida. Nuestra familia.</p>
+
+  <h2 style="margin-top:40px">Nuestros Tesoros</h2>
+  <p>Lo más valioso que nos dio la vida. Nuestra familia.</p>
+
+  <h3 style="margin-top:30px;color:#8a6a1f">Cómo han crecido...</h3>
+  <div class="fotos-crecieron">
+    <div>
+      <img src="foto-familia.jpg" alt="Nuestros tesoros">
+      <p><b>Nuestros Tesoros</b><br>Lo más valioso que nos dio la vida.</p>
+    </div>
+    <div>
+      <img src="familia-playa.jpg" alt="Familia en la playa">
+      <p><b>Hoy, ya todos grandes...</b><br>y seguimos juntos.</p>
+    </div>
+    <div>
+      <img src="familia-navidad.jpg" alt="Familia en Navidad">
+      <p><b>Y cada Navidad...</b><br>más amor y más familia.</p>
+    </div>
+  </div>
+
   <button class="btn2" onclick="mostrarGaleria()">📸 Fotos del Recuerdo - Ver Todas</button>
 </div>
 
@@ -63,23 +87,25 @@
   <h2>Detalles de la Celebración</h2>
   <div class="tarjeta">
     <h3>📅 Fecha y Lugar</h3>
-    <p><b>PENDIENTE - Dime fecha y lugar y lo pongo aquí</b></p>
+    <p><b>Sábado 24 de abril de 2027 • 8:00 PM</b><br>Casino Bellavista<br>La Paz, B.C.S.</p>
   </div>
   <div class="tarjeta">
     <h3>👨‍👩‍👧 Padrinos</h3>
-    <p><b>PENDIENTE - Pásame nombres de padrinos</b></p>
+    <p>Por confirmar... pronto les avisamos.</p>
   </div>
   <div class="tarjeta">
     <h3>❤️ Nuestros Hijos</h3>
-    <p><b>PENDIENTE - Pásame nombres de tus hijos</b></p>
+    <p>Brithany Xiomara Regalado Pacheco<br>
+    Victor Regalado Pacheco<br>
+    Gian Paulo Regalado Pacheco</p>
   </div>
   <div class="tarjeta">
     <h3>✨ Temática</h3>
-    <p>Bodas de Plata - 25 Años. Colores: Plata, dorado y blanco.</p>
+    <p>Bodas de Plata - 25 Años.<br>Gala con sombrero vaquero.<br>Colores: Plata, dorado, blanco y rojo.</p>
   </div>
   <div class="tarjeta">
     <h3>👔 Código de Vestimenta</h3>
-    <p><b>PENDIENTE - ¿Formal? ¿Plata? Dime y lo pongo</b><br>Evitar blanco y plata, esos colores son solo para Victor y Baleriana.</p>
+    <p><b>Gala con sombrero vaquero.</b><br>Traje elegante con sombrero vaquero.<br><br>Evitar blanco y plata, esos colores son solo para Victor y Baleriana.<br>Evitar beige y kaki.</p>
   </div>
 </div>
 
